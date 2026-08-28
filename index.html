@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Serverless API Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+
+        <div class="logo">
+            ⚡ Serverless<span>API</span>
+        </div>
+
+        <div class="status">
+            <span class="status-dot"></span>
+            API Ready
+        </div>
+
+    </header>
+
+
+    <!-- Main -->
+    <main class="container">
+
+        <!-- Hero -->
+        <section class="hero">
+
+            <div>
+                <p class="label">AWS LAMBDA PROJECT</p>
+
+                <h1>Serverless API</h1>
+
+                <p class="description">
+                    Test and explore a serverless API through
+                    a simple interactive dashboard.
+                </p>
+            </div>
+
+        </section>
+
+
+        <!-- API Information -->
+        <section class="info-grid">
+
+            <div class="info-card">
+                <div class="info-icon">☁️</div>
+                <div>
+                    <h3>Architecture</h3>
+                    <p>Serverless</p>
+                </div>
+            </div>
+
+            <div class="info-card">
+                <div class="info-icon">⚡</div>
+                <div>
+                    <h3>Runtime</h3>
+                    <p>Node.js</p>
+                </div>
+            </div>
+
+            <div class="info-card">
+                <div class="info-icon">🔗</div>
+                <div>
+                    <h3>Response</h3>
+                    <p>JSON</p>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- API Testing -->
+        <section class="api-card">
+
+            <div class="section-heading">
+                <div>
+                    <p class="small-label">API TESTING</p>
+                    <h2>Test Endpoint</h2>
+                </div>
+
+                <span class="method-badge" id="methodBadge">
+                    GET
+                </span>
+            </div>
+
+
+            <!-- Method Buttons -->
+            <div class="method-buttons">
+
+                <button
+                    class="method-btn active"
+                    data-method="GET">
+                    GET
+                </button>
+
+                <button
+                    class="method-btn"
+                    data-method="POST">
+                    POST
+                </button>
+
+                <button
+                    class="method-btn"
+                    data-method="DELETE">
+                    DELETE
+                </button>
+
+            </div>
+
+
+            <!-- POST Input -->
+            <div
+                class="input-section"
+                id="postSection"
+                style="display: none;">
+
+                <label for="nameInput">
+                    Name
+                </label>
+
+                <input
+                    type="text"
+                    id="nameInput"
+                    placeholder="Enter a name"
+                >
+
+                <label for="roleInput">
+                    Role
+                </label>
+
+                <input
+                    type="text"
+                    id="roleInput"
+                    placeholder="Enter a role"
+                >
+
+            </div>
+
+
+            <!-- Send Button -->
+            <button
+                class="send-btn"
+                id="sendBtn">
+
+                ▶ Send Request
+
+            </button>
+
+
+            <!-- Response -->
+            <div class="response-section">
+
+                <div class="response-header">
+
+                    <h3>API Response</h3>
+
+                    <span id="responseStatus">
+                        Waiting for request
+                    </span>
+
+                </div>
+
+                <pre id="responseBox">Click "Send Request" to test the API.</pre>
+
+            </div>
+
+        </section>
+
+
+        <!-- Endpoints -->
+        <section class="endpoints">
+
+            <div class="section-heading">
+                <div>
+                    <p class="small-label">AVAILABLE ENDPOINTS</p>
+                    <h2>API Operations</h2>
+                </div>
+            </div>
+
+
+            <div class="endpoint-list">
+
+                <div class="endpoint">
+
+                    <span class="endpoint-method get">
+                        GET
+                    </span>
+
+                    <div>
+                        <h3>Retrieve Data</h3>
+                        <p>Returns available API data.</p>
+                    </div>
+
+                </div>
+
+
+                <div class="endpoint">
+
+                    <span class="endpoint-method post">
+                        POST
+                    </span>
+
+                    <div>
+                        <h3>Create Data</h3>
+                        <p>Creates a new data object.</p>
+                    </div>
+
+                </div>
+
+
+                <div class="endpoint">
+
+                    <span class="endpoint-method delete">
+                        DELETE
+                    </span>
+
+                    <div>
+                        <h3>Delete Data</h3>
+                        <p>Deletes data from the API.</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            Serverless API | Project 3 of 4
+        </p>
+
+        <p>
+            AWS Lambda Style Application
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
